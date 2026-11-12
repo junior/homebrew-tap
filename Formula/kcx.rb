@@ -1,8 +1,8 @@
 class Kcx < Formula
   desc "Kubeconfig file per cluster: contexts, namespaces, profiles, a read-only shell"
   homepage "https://github.com/junior/kcx"
-  url "https://github.com/junior/kcx/archive/refs/tags/v2.2.4.tar.gz"
-  sha256 "b8f7602c43edde88ca6731de5d09c04362f24d9d9d45b6c934d1f230174c6a59"
+  url "https://github.com/junior/kcx/archive/refs/tags/v2.2.5.tar.gz"
+  sha256 "24004d618eb4cfc8f9f91db69fc9b5033f43507800efc45344d00d676e554e77"
   license "MIT"
   head "https://github.com/junior/kcx.git", branch: "main"
 
